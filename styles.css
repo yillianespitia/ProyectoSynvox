@@ -1,0 +1,191 @@
+/* --- CONFIGURACIÓN GENERAL --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #FEFEFE;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+/* --- ENCABEZADO --- */
+.header {
+    background-color: #2C4D47;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #FEFEFE;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.nav a {
+    color: #FEFEFE;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: opacity 0.3s;
+}
+
+.nav a:hover {
+    opacity: 0.8;
+}
+
+/* --- HERO SECTION --- */
+.hero {
+    background-color: #f4f6f5;
+    text-align: center;
+    padding: 80px 20px;
+    border-bottom: 2px solid #2C4D47;
+}
+
+.hero h1 {
+    color: #2C4D47;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #555;
+}
+
+/* --- CONTENEDORES GRID --- */
+.grid-subcategorias {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+/* Estilos de las listas dentro de las tarjetas */
+.subcategoria-card ul {
+    list-style: none;
+}
+
+.subcategoria-card li {
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+
+/* --- ESTILOS EXCLUSIVOS DE LA SECCIÓN DE PRODUCTOS --- */
+.productos-section {
+    background-color: #FEFEFE;
+}
+
+.productos-section .section-title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #2C4D47;
+}
+
+.productos-section .section-subtitle {
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 40px;
+    color: #666;
+}
+
+.productos-section .subcategoria-card {
+    background-color: #FEFEFE;
+    border: 2px solid #2C4D47;
+    border-radius: 8px;
+    padding: 30px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.productos-section .subcategoria-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(44, 77, 71, 0.15);
+}
+
+.productos-section .subcategoria-card h3 {
+    color: #2C4D47;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #2C4D47;
+    padding-bottom: 5px;
+    font-size: 20px;
+}
+
+.productos-section .subcategoria-card li {
+    color: #333;
+}
+
+
+/* --- ESTILOS EXCLUSIVOS DE LA SECCIÓN DE SERVICIOS --- */
+.servicios-section {
+    background-color: #2C4D47;
+}
+
+.servicios-section .section-title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #FEFEFE;
+}
+
+.servicios-section .section-subtitle {
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 40px;
+    color: #cbd5e1;
+}
+
+.servicios-section .subcategoria-card {
+    background-color: #FEFEFE;
+    border: none;
+    border-radius: 8px;
+    padding: 30px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.servicios-section .subcategoria-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.servicios-section .subcategoria-card h3 {
+    color: #2C4D47;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #2C4D47;
+    padding-bottom: 5px;
+    font-size: 20px;
+}
+
+.servicios-section .subcategoria-card li {
+    color: #444;
+}
+
+
+/* --- FOOTER --- */
+.footer {
+    background-color: #1e3531;
+    color: #FEFEFE;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
